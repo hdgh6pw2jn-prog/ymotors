@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# AI 검색·요약 봇 허용
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://hdgh6pw2jn-prog.github.io/ymotors/sitemap.xml
