@@ -12,7 +12,18 @@
   <meta property="og:locale" content="ko_KR" />
   <meta property="og:url" content="https://hdgh6pw2jn-prog.github.io/ymotors/" />
   <meta property="og:site_name" content="와이모터스" />
+  <meta property="og:image" content="https://hdgh6pw2jn-prog.github.io/ymotors/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="와이모터스 Y MOTORS 로고 — 칠곡 석적·구미 수입차·국산차 정비" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://hdgh6pw2jn-prog.github.io/ymotors/og-image.png" />
+  <meta name="theme-color" content="#08080a" />
   <link rel="canonical" href="https://hdgh6pw2jn-prog.github.io/ymotors/" />
+  <link rel="icon" type="image/png" href="favicon.png" sizes="192x192" />
+  <link rel="icon" type="image/png" href="logo.png" sizes="512x512" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 
   <script type="application/ld+json">
   {
@@ -20,6 +31,8 @@
     "@type": "AutoRepair",
     "name": "와이모터스 (공임천국 석적점)",
     "alternateName": ["와이모터스", "공임천국 석적점"],
+    "image": "https://hdgh6pw2jn-prog.github.io/ymotors/og-image.png",
+    "logo": "https://hdgh6pw2jn-prog.github.io/ymotors/logo.png",
     "description": "경상북도 칠곡군 석적읍 및 구미 생활권 자동차 정비소. BMW 전용 진단기(ISTA)와 수입차 전용 진단장비를 갖추고, BMW·아우디 공식 서비스센터 출신 전문 정비사가 직접 수입차 정비와 국산차 전 차종 수리·소모품 교체를 진행합니다.",
     "address": {
       "@type": "PostalAddress",
@@ -95,12 +108,13 @@
       --ink: #111622;
       --ink-muted: #566074;
       --line: rgba(17, 22, 34, 0.09);
-      --hero-bg: #0f1726;
+      --hero-bg: #08080a;
       --hero-ink: #f8fafc;
-      --accent: #e85d26;
-      --accent-soft: rgba(232, 93, 38, 0.12);
-      --badge-bg: rgba(232, 93, 38, 0.16);
-      --badge-ink: #ff8c5a;
+      --brand-red: #c12822;
+      --accent: #c12822;
+      --accent-soft: rgba(193, 40, 34, 0.12);
+      --badge-bg: rgba(193, 40, 34, 0.22);
+      --badge-ink: #ff7a72;
       --radius: 18px;
       --shadow: 0 10px 30px rgba(15, 23, 38, 0.06);
     }
@@ -113,10 +127,11 @@
         --ink: #f1f5f9;
         --ink-muted: #9aa6bc;
         --line: rgba(255, 255, 255, 0.09);
-        --hero-bg: #080c14;
+        --hero-bg: #08080a;
         --hero-ink: #f8fafc;
-        --accent: #f26b36;
-        --accent-soft: rgba(242, 107, 54, 0.16);
+        --brand-red: #e5484d;
+        --accent: #e5484d;
+        --accent-soft: rgba(229, 72, 77, 0.18);
         --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
       }
     }
@@ -151,12 +166,39 @@
 
     /* Hero */
     .hero {
+      position: relative;
+      overflow: hidden;
       background:
-        radial-gradient(120% 80% at 90% 10%, rgba(232, 93, 38, 0.22), transparent 55%),
-        radial-gradient(90% 70% at 10% 90%, rgba(59, 130, 246, 0.12), transparent 55%),
+        radial-gradient(110% 75% at 88% 0%, rgba(193, 40, 34, 0.20), transparent 58%),
+        radial-gradient(80% 60% at 0% 100%, rgba(193, 40, 34, 0.08), transparent 62%),
         var(--hero-bg);
       color: var(--hero-ink);
-      padding: 36px 20px 34px;
+      padding: 34px 20px 34px;
+      border-bottom: 1px solid rgba(193, 40, 34, 0.22);
+    }
+
+    .hero-logo {
+      display: block;
+      width: clamp(88px, 17vw, 112px);
+      height: auto;
+      margin: 0 0 16px;
+      filter: drop-shadow(0 10px 22px rgba(193, 40, 34, 0.28));
+    }
+
+    @media (min-width: 720px) {
+      .hero-inner {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+      }
+      .hero-logo {
+        flex-shrink: 0;
+        width: 132px;
+        margin: 0;
+      }
+      .hero-copy {
+        min-width: 0;
+      }
     }
 
     .container {
@@ -474,18 +516,21 @@
 <body>
 
   <header class="hero">
-    <div class="container">
-      <div class="eyebrow">경북 칠곡 석적 · 구미 자동차 정비</div>
-      <h1>
-        와이모터스
-        <span class="hero-subname">Y MOTORS · 공임천국 석적점</span>
-      </h1>
-      <p class="hero-desc">
-        BMW·아우디 공식 서비스센터 출신 전문 정비사가 직접 진단하고 수리합니다. BMW 전용 진단기(ISTA)와 수입차 전용 진단장비를 완비해, 수입차부터 국산차 전 차종까지 정확하고 꼼꼼하게 챙겨드려요.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="tel:010-9168-9465">전화 문의 010-9168-9465</a>
-        <a class="btn btn-ghost" href="#location">오시는 길 · 영업시간</a>
+    <div class="container hero-inner">
+      <img class="hero-logo" src="logo.png" width="512" height="512" alt="와이모터스 Y MOTORS 로고" />
+      <div class="hero-copy">
+        <div class="eyebrow">경북 칠곡 석적 · 구미 자동차 정비</div>
+        <h1>
+          와이모터스
+          <span class="hero-subname">Y MOTORS · 공임천국 석적점</span>
+        </h1>
+        <p class="hero-desc">
+          BMW·아우디 공식 서비스센터 출신 전문 정비사가 직접 진단하고 수리합니다. BMW 전용 진단기(ISTA)와 수입차 전용 진단장비를 완비해, 수입차부터 국산차 전 차종까지 정확하고 꼼꼼하게 챙겨드려요.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:010-9168-9465">전화 문의 010-9168-9465</a>
+          <a class="btn btn-ghost" href="#location">오시는 길 · 영업시간</a>
+        </div>
       </div>
     </div>
   </header>
